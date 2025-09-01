@@ -1,0 +1,22 @@
+plugins {
+    id 'java'
+}
+
+group = 'ru.mdemidkin'
+version = '0.0.1-SNAPSHOT'
+description = 'crpt-api'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(11)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.15.2'
+    implementation 'ch.qos.logback:logback-classic:1.4.8'
+}
